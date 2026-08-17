@@ -46,7 +46,7 @@ st.markdown("""
 # ── Virsraksts ────────────────────────────────────────────────────────────────
 st.markdown("## 🚀 SMU un MI — Skolotāja rīks")
 st.markdown(
-    "*Izaugsmes kods 2025 · Ilona Geide · MIT RAISE AI Ambassador Latvijā*"
+    "*Izaugsmes kods 2026 · Ilona Geide JA Latvija*"
 )
 st.divider()
 
@@ -77,7 +77,7 @@ with tab1:
 
         mode = st.radio(
             "Ko vēlies saņemt?",
-            ["Pilns novērtējums (SWOT + riski + ieteikumi)",
+            ["Pilns novērtējums (SVID + riski + ieteikumi)",
              "Ātrais pārskats (2 min lasīšanai)",
              "Idejas konkretizācija (5 produktu varianti)"],
             horizontal=False,
@@ -98,7 +98,7 @@ Budžets: {budget} EUR
 
 Novērtē šo ideju ar šādu struktūru:
 
-**1. SWOT analīze** (4 punkti katrā kvadrantā, ņem vērā skolēnu ierobežojumus)
+**1. SVID analīze** (4 punkti katrā kvadrantā, ņem vērā skolēnu ierobežojumus)
 
 **2. Realizējamība** — vai šī ideja ir reālistiska šai komandai? (1–2 teikumi)
 
@@ -218,16 +218,16 @@ Salīdzini ar tipiskām SMU attīstības fāzēm un norādi:
 
 Tonis — motivējošs. Atbildi latviski."""
         },
-        "📋 SWOT analīze no idejas": {
+        "📋 SVID analīze no idejas": {
             "desc": "Kā skolēnu uzdevums vai skolotāja pārbaudes rīks.",
             "color": "#F5A623",
-            "text": """Sagatavo SWOT analīzi šādai SMU biznesa idejai:
+            "text": """Sagatavo SVID analīzi šādai SMU biznesa idejai:
 
 [IDEJAS APRAKSTS — produkts, cena, mērķauditorija, pārdošanas kanāls]
 
 Komanda — [SKAITS] skolēni ar [EUR] budžetu.
 
-Katram SWOT kvadrantam 3–4 konkrēti punkti.
+Katram SVID kvadrantam 3–4 konkrēti punkti.
 Ņem vērā, ka realizētāji ir skolēni ar ierobežotu laiku un budžetu.
 Atbildi latviski."""
         },
