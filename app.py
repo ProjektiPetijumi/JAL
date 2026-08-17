@@ -343,7 +343,7 @@ with tab3:
 # ── Kājene ────────────────────────────────────────────────────────────────────
 st.divider()
 st.markdown(
-    "<center><small>Ilona Geide · MIT RAISE AI Ambassador Latvijā · "
-    "JA Latvia 'Izaugsmes kods' 2025</small></center>",
+    "<center><small>Ilona Geide · "
+    "JA Latvia 'Izaugsmes kods' 2026</small></center>",
     unsafe_allow_html=True
 )
