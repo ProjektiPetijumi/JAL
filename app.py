@@ -46,7 +46,7 @@ st.markdown("""
 # ── Virsraksts ────────────────────────────────────────────────────────────────
 st.markdown("## 🚀 SMU un MI — Skolotāja rīks")
 st.markdown(
-    "*Izaugsmes kods 2026 · Ilona Geide JA Latvija*"
+    "*Izaugsmes kods 2026 · Ilona Geide · JA Latvija*"
 )
 st.divider()
 
